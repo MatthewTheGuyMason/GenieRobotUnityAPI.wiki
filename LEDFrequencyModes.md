@@ -15,7 +15,7 @@ using GenieUnityInterface;
 
 public class Example : MonoBehaviour
 {
-    // Adding and removing the SetDriveModeAndMove function from the list of events called from the OnInitializeSuccessEvent depending on if the script is enabled
+    // Adding and removing the SetLEDRedConstant function from the list of events called from the OnInitializeSuccessEvent depending on if the script is enabled
     private void OnEnable()
     {
         GenieMessageReceiver.OnInitializeSuccessEvent += SetLEDRedConstant;
