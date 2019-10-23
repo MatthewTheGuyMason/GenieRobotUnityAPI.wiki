@@ -4,7 +4,7 @@ public static void MoveForwards(int numberOfUnits);
 # Parameters
 numberofUnits - Either the distance in cm, or the time in ms to move depending on drive mode
 # Description 
-Gets the genie robot to move backwards by a given number of units
+Gets the genie robot to move Forwards by a given number of units
 # Example
 This script initialises the robot then on successful initialise it will switch to time drive mode and move forward for 2000 milliseconds (2 seconds).
 ```
