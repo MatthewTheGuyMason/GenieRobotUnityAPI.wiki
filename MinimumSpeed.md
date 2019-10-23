@@ -4,7 +4,7 @@ public const int MinimumSpeed = 1;
 # Description
 The slowest speed that the robot can be set to.
 # Example
-This script initialises the robot then on successful initialise it will set the robot's speed to 50 and move forward by 100 units.
+This script initialises the robot then on successful initialise it will set the robot's speed to the mid point between the minimum and maximum speeds and move forwards by 100 units
 ```
 using UnityEngine;
 using GenieUnityInterface;
@@ -32,7 +32,7 @@ public class Example : MonoBehaviour
 
     private void SetSpeedAndMove(string message)
     {
-        GenieInterface.SetSpeed(50);
+        GenieInterface.SetSpeed(GenieInterface.MinimumSpeed);
         GenieInterface.MoveForward(100);
     }
 }
