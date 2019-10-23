@@ -16,7 +16,8 @@ using System.Collections;
 
 public class Example : MonoBehaviour
 {
-    // Binding the RequestID method to the OnInitializeSuccessEvent event and the LogIDMessage method to the OnCurrentDriveModeSentEvent
+    // Binding the RequestID method to the OnInitializeSuccessEvent 
+    //event and the LogIDMessage method to the OnCurrentDriveModeSentEvent
     // depending on if the script is enabled
     private void OnEnable()
     {
