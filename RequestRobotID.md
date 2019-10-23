@@ -17,7 +17,7 @@ using System.Collections;
 public class Example : MonoBehaviour
 {
     // Binding the RequestID method to the OnInitializeSuccessEvent 
-    //event and the LogIDMessage method to the OnCurrentDriveModeSentEvent
+    // event and the LogIDMessage method to the OnRobotIDSentEvent
     // depending on if the script is enabled
     private void OnEnable()
     {
@@ -43,7 +43,7 @@ public class Example : MonoBehaviour
 
     private void LogIDMessage(string message)
     {
-        Debug.Log("The drive mode is: " + message);
+        Debug.Log("The ID is: " + message);
     }
 }
 ```
