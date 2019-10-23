@@ -37,5 +37,4 @@ public class Example : MonoBehaviour
         GenieInterface.MoveForward(100);
     }
 }
-
 ```
