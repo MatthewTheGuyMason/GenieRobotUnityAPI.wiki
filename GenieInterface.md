@@ -1,12 +1,7 @@
 # GenieInterface
 This class is a static class for calling all the functionality of the robot
-### Public Enums
-#### DriveModes
-This enums contains the differnt drive mode that control the given units effect the movement functions. Distance will mean that the robot will move a given number centimeters. Time will mean the robot moves for a given number of miliseconds
-```
-Time = 0
-Distance = 0
-```
+## Public Enums
+[DriveModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/GenieInterface/DriveModes)- This enum contains the different drive mode that control the given units effect the movement functions.
 
 #### LEDColours
 This different colours that the centeral LED can be show
