@@ -4,8 +4,8 @@ public static void RequestCurrentDriveMode()
 # Description
 Gets the Java side to send a message containing the current drive mode of the robot.
 # Example
-This script initialises the robot then on the OnInitializeSuccessEvent event is triggered its call the request. When the 
-OnCurrentDriveModeSentEvent event triggers from the request it call the LogDriveModeMessage that logs the drive mode message received.
+This script initialises the robot then when the OnInitializeSuccessEvent event is triggered its call the request. When the 
+OnCurrentDriveModeSentEvent event triggers from the request it calls the LogDriveModeMessage that logs the drive mode message received.
 ```
 using UnityEngine;
 using GenieUnityInterface;
