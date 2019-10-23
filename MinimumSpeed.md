@@ -32,8 +32,10 @@ public class Example : MonoBehaviour
 
     private void SetSpeedAndMove(string message)
     {
-        GenieInterface.SetSpeed(GenieInterface.MinimumSpeed);
+        // Gets the mid point of the allowed speed by adding the range / 2 then adding that to the minimum speed
+        GenieInterface.SetSpeed(GenieInterface.MinimumSpeed + (GenieInterface.MinimumSpeed - GenieInterface.MinimumSpeed) / 2);
         GenieInterface.MoveForward(100);
     }
 }
+
 ```
