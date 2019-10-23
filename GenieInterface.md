@@ -41,6 +41,9 @@ This class is a static class for calling all the functionality of the robot
 [RequestCurrentSpeed](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/RequestCurrentSpeed) - 
 Gets the Java side to send a message containing the current speed of the robot.
 
+[RequestIsfallPreventionOff](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/RequestIsfallPreventionOff) - 
+Gets the Java side to send a message containing the state of the fall prevention
+
 [RequestRobotID](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/RequestRobotID) - Gets the Java side to send a message containing the robot's ID.
 
 [RequestRobotName](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/RequestRobotName) - Gets the Java side to send a message containing the robot's name.
