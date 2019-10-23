@@ -5,7 +5,7 @@ public static void RequestCurrentSpeed()
 Gets the Java side to send a message containing the current speed of the robot.
 # Example
 This script initialises the robot then on the OnInitializeSuccessEvent event is triggered its calls the request. When the 
-OnCurrentDriveModeSentEvent event triggers from the request it call the LogDriveModeMessage that logs the speed message received.
+OnCurrentSpeedSentEvent event triggers from the request it call the LogCurrentSpeedMessage that logs the current speed message received.
 ```
 using UnityEngine;
 using GenieUnityInterface;
@@ -16,17 +16,17 @@ using System.Collections;
 
 public class Example : MonoBehaviour
 {
-    // Binding the RequestDriveMode method to the OnInitializeSuccessEvent event and the LogDriveModeMessage method to the OnCurrentDriveModeSentEvent
+    // Binding the RequestSpeed method to the OnInitializeSuccessEvent event and the LogCurrentSpeedMessage method to the OnCurrentSpeedSentEvent
     // depending on if the script is enabled
     private void OnEnable()
     {
         GenieMessageReceiver.OnInitializeSuccessEvent += RequestSpeed;
-        GenieMessageReceiver.OnCurrentSpeedSentEvent+= LogDriveModeMessage;
+        GenieMessageReceiver.OnCurrentSpeedSentEvent+= LogCurrentSpeedMessage;
     }
     private void OnDisable()
     {
         GenieMessageReceiver.OnInitializeSuccessEvent -= RequestSpeed;
-        GenieMessageReceiver.OnCurrentSpeedSentEvent-= LogDriveModeMessage;
+        GenieMessageReceiver.OnCurrentSpeedSentEvent-= LogCurrentSpeedMessage;
     }
 
     // Start is called before the first frame update
@@ -40,9 +40,9 @@ public class Example : MonoBehaviour
         GenieInterface.RequestCurrentSpeed();
     }
 
-    private void LogDriveModeMessage(string message)
+    private void LogCurrentSpeedMessage(string message)
     {
-        Debug.Log("The drive mode is: " + message);
+        Debug.Log("The current speed is: " + message);
     }
 }
 ```
