@@ -3,7 +3,9 @@ public static void SetLED(bool off, LEDColours colour, LEDFrequencyModes frequen
 ```
 # Parameters
 off - If the light should be off.
+
 colour - The colour the light should be.
+
 frequencyMode - The mode for how often the light shines.
 # Description
 Sets the LED to on the front of the genie robot to specific values
