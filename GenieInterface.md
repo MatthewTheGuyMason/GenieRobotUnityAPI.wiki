@@ -55,4 +55,4 @@ Gets the Java side to send a message containing the current speed of the robot.
 
 [SetWake](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/SetWake) - Sets the wake up state to the given value.
 
-[SetWake](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/ShutDown) - Shuts the robot down as if you had just pressed the power button.
+[ShutDown](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/ShutDown) - Shuts the robot down as if you had just pressed the power button.
