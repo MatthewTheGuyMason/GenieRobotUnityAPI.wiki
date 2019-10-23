@@ -11,7 +11,7 @@ This class is a static class for calling all the functionality of the robot
 [AudioMessage](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/AudioMessage) - The struct for storing the audio data and data length given when converted from the message given by the OnAudio callback.
 
 ## Public Const Variables.
-[MiniumSpeed](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/MiniumSpeed) - The slowest speed that the robot can be set to.
+[MiniumSpeed](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/MinimumSpeed) - The slowest speed that the robot can be set to.
 
 [MaximumSpeed](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/MaximumSpeed) - The fastest speed that the robot can be set to.
 
