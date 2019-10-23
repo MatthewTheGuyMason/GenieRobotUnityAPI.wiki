@@ -4,7 +4,7 @@ public static void RequestRobotID()
 # Description
 Gets the Java side to send a message containing the ID of the robot.
 # Example
-This script initialises the robot then on the OnInitializeSuccessEvent event is triggered its call the request. When the 
+This script initialises the robot then when the OnInitializeSuccessEvent event is triggered it calls the request. When the 
 OnRobotIDSentEvent event triggers from the request it calls the LogIDMessage that logs the ID message received.
 ```
 using UnityEngine;
