@@ -1,14 +1,14 @@
 # GenieInterface
-This class is a static class for calling all the functionality of the robot
+This class is a static class for calling all the functionality of the robot.
 ## Public Enums
-[DriveModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/DriveModes) - This enum contains the different drive mode that control the given units effect the movement functions.
+[DriveModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/DriveModes) - This enum contains the different drive modes that control the given units affect the movement functions.
 
 [LEDColours](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/LEDColours) - This enum contains the different colours that the central LED can be show.
 
-[LEDFrequencyModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/LEDFrequencyModes) - The different modes for how often the light shines on the LED.
+[LEDFrequencyModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/LEDFrequencyModes) - The different modes for how often the light shines from the LED.
 
 ## Public Structs
-[AudioMessage](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/AudioMessage) - The struct for storing the audio data and data length given when converted from the message given by the OnAudio callback.
+[AudioMessage](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/AudioMessage) - The struct for storing the audio data and data length given when converting from the message given by the OnAudio callback.
 
 ## Public Const Variables.
 [MinimumSpeed](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/MinimumSpeed) - The slowest speed that the robot can be set to.
@@ -16,7 +16,7 @@ This class is a static class for calling all the functionality of the robot
 [MaximumSpeed](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/MaximumSpeed) - The fastest speed that the robot can be set to.
 
 ## Public Functions
-[UnpackAudioMessage](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/UnpackAudioMessage) -Converts the string message to set of bytes and a an int length that the callback originally gave.
+[UnpackAudioMessage](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/UnpackAudioMessage) - Converts the string message to an array of bytes and an int length that the callback originally gave.
 
 [DeinitializeRobot](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/DeinitializeRobot) - De-initialises the genie robot functionality on the Java end.
 
