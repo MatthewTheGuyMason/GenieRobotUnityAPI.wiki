@@ -1,6 +1,6 @@
 # Classes
 
 * [GenieInterface](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/GenieInterface)
-* Public Enums
+    * Public Enums
 **[DriveModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/DriveModes)
 
