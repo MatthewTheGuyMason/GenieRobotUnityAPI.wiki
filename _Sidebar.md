@@ -2,7 +2,7 @@
 
 * [GenieInterface](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/GenieInterface)
     * Public Enums
-         * [[[DriveModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/DriveModes)]]
+         * [[DriveModes]]
          * [LEDColours](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/LEDColours)
          * [LEDFrequencyModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/LEDFrequencyModes)
     * Public Structs
