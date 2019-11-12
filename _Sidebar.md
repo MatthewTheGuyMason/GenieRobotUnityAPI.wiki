@@ -1,7 +1,7 @@
 # Classes
 
 * [GenieInterface](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/GenieInterface)
-     *
+     * Public Enums
          * [DriveModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/DriveModes)
          * [LEDColours](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/LEDColours)
          * [LEDFrequencyModes](https://github.com/MatthewTheGuyMason/GenieRobotUnityAPI/wiki/LEDFrequencyModes)
