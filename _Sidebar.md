@@ -1,4 +1,5 @@
-# [[GenieInterface]]
+# Classes
+## [[GenieInterface]]
 * Public Enums
     * [[DriveModes]]
     * [[LEDColours]]
